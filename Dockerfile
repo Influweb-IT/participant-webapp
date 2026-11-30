@@ -18,7 +18,7 @@ RUN yarn build
 
 # production environment
 # unprivileged nginx: runs as uid 101, listens on 8080, pid and temp files in /tmp
-FROM nginx/nginx-unprivileged:1.30.6-alpine3.24
+FROM nginx/nginx-unprivileged:1.30.8-alpine3.24
 USER root
 RUN apk upgrade --no-cache
 COPY --from=build /app/dist /usr/share/nginx/html
