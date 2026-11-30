@@ -343,7 +343,7 @@
     }
   },
   "whatsAppOptIn": {
-    "statement": "[DRAFT] By verifying your number you agree to receive Influweb (ISI Foundation) notifications on WhatsApp, sent through Meta. You can turn them off at any time in your settings, by deleting your number or by replying STOP. More details in the [privacy notice](/privacy)."
+    "statement": "By verifying your number you agree to receive Influweb (ISI Foundation) notifications on WhatsApp, sent through Meta. You can turn them off at any time in your settings, by deleting your number or by replying STOP. More details in the [privacy notice](/privacy)."
   },
   "deleteAccount": {
     "title": "Withdraw from study",

@@ -68,7 +68,7 @@ After the study, your responses to the questionnaires will be kept for at least 
 - **What for:** only to send you the verification code and the study notifications (weekly reminder, newsletter, study messages) on WhatsApp, if you choose this channel. By verifying the number you agree to receive them.
 - **Who processes it:** messages are sent through Meta's WhatsApp Business platform, which acts as data processor. Data may be transferred to the United States [DRAFT: legal basis for the transfer and agreement with Meta].
 - **How long:** the record of the messages sent is kept for [DRAFT: 180 days] and is deleted together with your account.
-- **Login links:** some messages contain a link that signs you in without a password; it stays valid for [DRAFT: 7 days]. Do not forward it.
+- **Login links:** some messages contain a link that opens the login page with your e-mail already filled in; you still need your password to sign in. The link stays valid for [DRAFT: 7 days]. Do not forward it.
 - **Replies:** the number the messages come from is not monitored and replies are not read, except STOP, which turns WhatsApp notifications off.
 - **How to stop:** untick WhatsApp in your settings, delete your number in your settings, or reply STOP to any of the messages.
 

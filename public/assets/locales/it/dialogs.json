@@ -225,7 +225,7 @@
     }
   },
   "whatsAppOptIn": {
-    "statement": "[DRAFT] Verificando il numero accetti di ricevere le notifiche di Influweb (Fondazione ISI) su WhatsApp, inviate tramite Meta. Puoi disattivarle in qualsiasi momento dalle impostazioni, eliminando il numero o rispondendo STOP. Maggiori dettagli nell'[informativa sulla privacy](/privacy)."
+    "statement": "Verificando il numero accetti di ricevere le notifiche di Influweb (Fondazione ISI) su WhatsApp, inviate tramite Meta. Puoi disattivarle in qualsiasi momento dalle impostazioni, eliminando il numero o rispondendo STOP. Maggiori dettagli nell'[informativa sulla privacy](/privacy)."
   },
   "deleteAccount": {
     "title": "Ritiro dallo studio",
