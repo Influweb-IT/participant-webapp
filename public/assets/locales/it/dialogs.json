@@ -57,6 +57,7 @@
       "phoneAlreadyRegistered": "Questo numero di telefono è già registrato",
       "invalidPhone": "Il numero di telefono inserito non è valido",
       "phoneCountryNotAllowed": "Non sono accettati numeri di telefono di questo paese.",
+      "phoneNotMobile": "Sono accettati solo numeri di cellulare.",
       "unknown": "Qualcosa è andato storto."
     }
   },
@@ -248,7 +249,8 @@
       "tooShort": "Il numero è troppo corto",
       "tooLong": "Il numero è troppo lungo",
       "invalid": "Il numero non è valido per il prefisso selezionato",
-      "countryNotAllowed": "Non sono accettati numeri di questo paese"
+      "countryNotAllowed": "Non sono accettati numeri di questo paese",
+      "notMobile": "Sono accettati solo numeri di cellulare"
     },
     "info": "Inserisci il tuo numero di telefono. Riceverai un codice di verifica tramite WhatsApp.",
     "cancelBtn": "Annulla",
@@ -257,6 +259,7 @@
       "wrongPasswordOrAccountId": "Qualcosa è andato storto. Controlla le tue informazioni. (il numero di telefono potrebbe essere errato)",
       "wrongPhoneFormat": "Qualcosa è andato storto. Controlla le tue informazioni. (il numero di telefono potrebbe essere errato)",
       "phoneCountryNotAllowed": "Non sono accettati numeri di telefono di questo paese.",
+      "phoneNotMobile": "Sono accettati solo numeri di cellulare.",
       "phoneAlreadyTaken": "Questo numero di telefono è già registrato da un altro utente.",
       "unknown": "Qualcosa è andato storto. Controlla le tue informazioni o riprova più tardi.",
       "recipientNotAllowed": "Questo numero non è abilitato a ricevere messaggi WhatsApp. Controlla il numero inserito.",
@@ -291,6 +294,7 @@
       "wrongPasswordOrAccountId": "Qualcosa è andato storto. Controlla le tue informazioni. (il numero di telefono potrebbe essere errato)",
       "wrongPhoneFormat": "Il formato del numero di telefono non è valido.",
       "phoneCountryNotAllowed": "Non sono accettati numeri di telefono di questo paese.",
+      "phoneNotMobile": "Sono accettati solo numeri di cellulare.",
       "phoneAlreadyTaken": "Questo numero di telefono è già registrato da un altro utente.",
       "unknown": "Qualcosa è andato storto. Controlla le tue informazioni o riprova più tardi.",
       "recipientNotAllowed": "Questo numero non è abilitato a ricevere messaggi WhatsApp. Controlla il numero inserito.",

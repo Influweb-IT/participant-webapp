@@ -57,6 +57,7 @@
       "phoneAlreadyRegistered": "This phone number is already registered",
       "invalidPhone": "The phone number you entered is not valid",
       "phoneCountryNotAllowed": "Phone numbers from this country are not accepted.",
+      "phoneNotMobile": "Only mobile phone numbers are accepted.",
       "unknown": "Something has gone wrong."
     }
   },
@@ -269,7 +270,8 @@
       "tooShort": "The number is too short",
       "tooLong": "The number is too long",
       "invalid": "This is not a valid number for the selected country",
-      "countryNotAllowed": "Numbers from this country are not accepted"
+      "countryNotAllowed": "Numbers from this country are not accepted",
+      "notMobile": "Only mobile numbers are accepted"
     },
     "info": "Enter your phone number. You will receive a verification code via WhatsApp.",
     "cancelBtn": "Cancel",
@@ -278,6 +280,7 @@
       "wrongPasswordOrAccountId": "Something went wrong. Check your information. (the phone number might be incorrect)",
       "wrongPhoneFormat": "Something went wrong. Check your information. (the phone number might be incorrect)",
       "phoneCountryNotAllowed": "Phone numbers from this country are not accepted.",
+      "phoneNotMobile": "Only mobile phone numbers are accepted.",
       "phoneAlreadyTaken": "This phone number is already registered by another user.",
       "unknown": "Something went wrong. Check your information or try again later.",
       "recipientNotAllowed": "This number is not enabled to receive WhatsApp messages. Please check the number you entered.",
@@ -312,6 +315,7 @@
       "wrongPasswordOrAccountId": "Something went wrong. Check your information. (the phone number might be incorrect)",
       "wrongPhoneFormat": "The phone number format is not valid.",
       "phoneCountryNotAllowed": "Phone numbers from this country are not accepted.",
+      "phoneNotMobile": "Only mobile phone numbers are accepted.",
       "phoneAlreadyTaken": "This phone number is already registered by another user.",
       "unknown": "Something went wrong. Check your information or try again later.",
       "recipientNotAllowed": "This number is not enabled to receive WhatsApp messages. Please check the number you entered.",
