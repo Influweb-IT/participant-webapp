@@ -56,6 +56,7 @@
       "userCreationFailed": "Something has gone wrong.",
       "phoneAlreadyRegistered": "This phone number is already registered",
       "invalidPhone": "The phone number you entered is not valid",
+      "phoneCountryNotAllowed": "Phone numbers from this country are not accepted.",
       "unknown": "Something has gone wrong."
     }
   },
@@ -267,7 +268,8 @@
     "phoneValidation": {
       "tooShort": "The number is too short",
       "tooLong": "The number is too long",
-      "invalid": "This is not a valid number for the selected country"
+      "invalid": "This is not a valid number for the selected country",
+      "countryNotAllowed": "Numbers from this country are not accepted"
     },
     "info": "Enter your phone number. You will receive a verification code via WhatsApp.",
     "cancelBtn": "Cancel",
@@ -275,6 +277,7 @@
     "errors": {
       "wrongPasswordOrAccountId": "Something went wrong. Check your information. (the phone number might be incorrect)",
       "wrongPhoneFormat": "Something went wrong. Check your information. (the phone number might be incorrect)",
+      "phoneCountryNotAllowed": "Phone numbers from this country are not accepted.",
       "phoneAlreadyTaken": "This phone number is already registered by another user.",
       "unknown": "Something went wrong. Check your information or try again later.",
       "recipientNotAllowed": "This number is not enabled to receive WhatsApp messages. Please check the number you entered.",
@@ -308,6 +311,7 @@
     "errors": {
       "wrongPasswordOrAccountId": "Something went wrong. Check your information. (the phone number might be incorrect)",
       "wrongPhoneFormat": "The phone number format is not valid.",
+      "phoneCountryNotAllowed": "Phone numbers from this country are not accepted.",
       "phoneAlreadyTaken": "This phone number is already registered by another user.",
       "unknown": "Something went wrong. Check your information or try again later.",
       "recipientNotAllowed": "This number is not enabled to receive WhatsApp messages. Please check the number you entered.",
